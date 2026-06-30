@@ -65,69 +65,9 @@ h1 {
 
 .number {
     position: absolute;
-}
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding-top: 10px;
 
-.number12 {
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-.number1 {
-    top: 25px;
-    right: 75px;
-
-}
-
-.number2 {
-
-    top: 75px;
-    right: 25px;
-}
-
-.number3 {
-    top: 50%;
-    right: 10px;
-    transform: translateY(-50%);
-}
-
-.number4 {
-    bottom: 75px;
-    right: 25px;
-}
-
-.number5 {
-    bottom: 25px;
-    right: 75px;
-}
-
-.number6 {
-    left: 50%;
-    bottom: 10px;
-    transform: translateX(50%);
-}
-
-.number7 {
-    bottom: 25px;
-    left: 75px;
-}
-
-.number8 {
-    bottom: 75px;
-    left: 25px;
-}
-
-.number9 {
-    top: 50%;
-    left: 10px;
-    transform: translateY(-50%);
-}
-
-.number10 {
-    top: 75px;
-    left: 20px;
-}
-
-.number11 {
-    top: 25px;
-    left: 65px;
 }
