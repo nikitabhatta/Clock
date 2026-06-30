@@ -21,4 +21,4 @@ function updateClock() {
     secondHand.style.transform = "translateX(-50%) rotate(" + secondRotation + "deg)";
 }
 updateClock();
-setInterval(updateClock, 1000);
+setInterval(updateClock, 1000); // 1000- updateclock every 1 second
